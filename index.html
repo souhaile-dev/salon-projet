@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark" dir="ltr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Aura Beauty | Hammam & Soins de Luxe – Casablanca, Roches Noires</title>
+  <meta name="description" content="Aura Beauty, salon hammam & beauté de luxe à Casablanca (Roches Noires). Hammam, gommage, manucure, polygel, soins cheveux. Packs Gold & Premium dès 399 Dhs."/>
+  <meta name="keywords" content="hammam casablanca, salon beauté roches noires, gommage, savonnage, manicure, pédicure, polygel, soin cheveux, hammam luxe maroc"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=Raleway:wght@300;400;500;600&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet"/>
+  <style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --noir:#0A0A0A;--or:#C9A96E;--or-l:#E0C48A;--creme:#FAF5EE;
+    --rose:#E8D5C4;--taupe:#6B5B4E;--taupe-l:#A89888;--blanc:#fff;
+    --bg:#0A0A0A;--bg2:#0e0a07;--bg3:#070503;
+    --txt:#FAF5EE;--txt2:#A89888;--card-bg:rgba(255,255,255,.03);
+    --border:rgba(201,169,110,.2);
+  }
+  [data-theme="light"]{
+    --bg:#F7F2EA;--bg2:#EDE5D8;--bg3:#E5DAC8;
+    --txt:#1a1208;--txt2:#6B5B4E;--card-bg:rgba(255,255,255,.92);
+    --border:rgba(150,110,60,.3);--noir:#F7F2EA;--creme:#1a1208;
+  }
+  [data-theme="light"] .pack{box-shadow:0 4px 20px rgba(150,100,40,.08)}
+  [data-theme="light"] #experience .exp-vis{background:
+    repeating-conic-gradient(rgba(201,169,110,.12) 0% 25%,transparent 0% 50%) 0 0/40px 40px,
+    linear-gradient(135deg,rgba(201,169,110,.3) 0%,rgba(237,229,216,.8) 100%),#EDE5D8}
+  [data-theme="light"] .t-card{box-shadow:0 4px 18px rgba(150,100,40,.08)}
+  [data-theme="light"] .cf-field input,[data-theme="light"] .cf-field textarea{background:rgba(255,255,255,.9);color:#1a1208}
+  html{scroll-behavior:smooth}
+  body{font-family:'Raleway',sans-serif;background:var(--bg);color:var(--txt);overflow-x:hidden;transition:background .4s,color .4s}
+  [dir="rtl"]{font-family:'Noto Naskh Arabic','Raleway',sans-serif}
+
+  /* NAV */
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:18px 48px;display:flex;justify-content:space-between;align-items:center;background:linear-gradient(to bottom,rgba(10,10,10,.95),transparent);transition:background .4s}
+  [data-theme="light"] nav{background:linear-gradient(to bottom,rgba(247,242,234,.97),transparent)}
+  nav.scrolled{background:rgba(10,10,10,.97)!important;backdrop-filter:blur(12px);border-bottom:1px solid rgba(201,169,110,.15)}
+  [data-theme="light"] nav.scrolled{background:rgba(247,242,234,.97)!important}
+  .nav-logo{font-family:'Playfair Display',serif;font-size:1.55rem;font-style:italic;color:var(--or);text-decoration:none;line-height:1.1}
+  .nav-logo small{display:block;font-style:normal;font-weight:300;font-size:.75rem;letter-spacing:.28em;text-transform:uppercase;color:var(--txt2)}
+  .nav-links{display:flex;gap:32px;list-style:none}
+  .nav-links a{color:var(--txt2);text-decoration:none;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;transition:color .3s}
+  .nav-links a:hover{color:var(--or)}
+  .nav-right{display:flex;gap:12px;align-items:center}
+  .nav-cta{background:transparent;border:1px solid var(--or);color:var(--or);padding:9px 22px;font-family:'Raleway',sans-serif;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;transition:all .3s;text-decoration:none}
+  .nav-cta:hover{background:var(--or);color:#0A0A0A}
+  /* toggles */
+  .toggle-btn{background:none;border:1px solid var(--border);color:var(--txt2);padding:7px 11px;cursor:pointer;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;transition:all .3s;font-family:'Raleway',sans-serif}
+  .toggle-btn:hover{border-color:var(--or);color:var(--or)}
+  .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+  .hamburger span{width:22px;height:1px;background:var(--or);display:block}
+
+  /* HERO */
+  #hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .hero-bg{position:absolute;inset:0;background:
+    radial-gradient(ellipse 60% 80% at 80% 50%,rgba(201,169,110,.09) 0%,transparent 70%),
+    radial-gradient(ellipse 50% 60% at 20% 80%,rgba(201,169,110,.06) 0%,transparent 60%),
+    linear-gradient(160deg,#0A0A0A 0%,#1a120a 50%,#0A0A0A 100%)}
+  [data-theme="light"] .hero-bg{background:
+    radial-gradient(ellipse 60% 80% at 80% 50%,rgba(201,169,110,.18) 0%,transparent 70%),
+    linear-gradient(160deg,#EDE5D8 0%,#D4C4A8 50%,#EDE5D8 100%)}
+  .hero-pat{position:absolute;inset:0;opacity:.03;background-image:repeating-linear-gradient(45deg,var(--or) 0,var(--or) 1px,transparent 0,transparent 50%),repeating-linear-gradient(-45deg,var(--or) 0,var(--or) 1px,transparent 0,transparent 50%);background-size:30px 30px}
+  .steam{position:absolute;border-radius:50%;filter:blur(80px);animation:drift 12s ease-in-out infinite alternate}
+  .s1{width:500px;height:500px;background:rgba(201,169,110,.07);top:-10%;right:10%}
+  .s2{width:350px;height:350px;background:rgba(232,213,196,.05);bottom:5%;left:5%;animation-delay:-4s}
+  .s3{width:250px;height:250px;background:rgba(201,169,110,.05);top:40%;left:30%;animation-delay:-8s}
+  @keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(30px,-20px) scale(1.1)}}
+  .hero-c{position:relative;z-index:2;text-align:center;padding:0 24px;max-width:860px}
+  .eyebrow{display:inline-block;font-size:.68rem;letter-spacing:.35em;text-transform:uppercase;color:var(--or);margin-bottom:28px;position:relative}
+  .eyebrow::before,.eyebrow::after{content:'';position:absolute;top:50%;width:38px;height:1px;background:var(--or);opacity:.5}
+  .eyebrow::before{right:calc(100% + 14px)}.eyebrow::after{left:calc(100% + 14px)}
+  .hero-t{font-family:'Playfair Display',serif;font-size:clamp(3rem,8vw,6.5rem);line-height:1.05;font-weight:400;color:var(--txt);margin-bottom:14px}
+  .hero-t em{font-style:italic;color:var(--or);display:block}
+  [dir="rtl"] .hero-t{font-family:'Noto Naskh Arabic',serif}
+  .hero-sub{font-size:.88rem;letter-spacing:.1em;color:var(--txt2);margin-bottom:48px;font-weight:300;line-height:1.8}
+  .hero-sub strong{color:var(--or-l);font-weight:400}
+  .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .btn-p{background:var(--or);color:#0A0A0A;padding:15px 38px;font-family:'Raleway',sans-serif;font-size:.73rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;border:none;cursor:pointer;text-decoration:none;transition:all .3s;display:inline-block}
+  .btn-p:hover{background:var(--or-l);transform:translateY(-2px)}
+  .btn-g{background:transparent;color:var(--txt);padding:15px 38px;font-family:'Raleway',sans-serif;font-size:.73rem;letter-spacing:.2em;text-transform:uppercase;border:1px solid rgba(201,169,110,.35);cursor:pointer;text-decoration:none;transition:all .3s;display:inline-block}
+  .btn-g:hover{border-color:var(--or);color:var(--or)}
+  .scroll-ind{position:absolute;bottom:38px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--txt2);font-size:.63rem;letter-spacing:.22em;text-transform:uppercase;animation:bob 2.2s ease-in-out infinite}
+  .scroll-ind::after{content:'';width:1px;height:46px;background:linear-gradient(to bottom,var(--or),transparent)}
+  @keyframes bob{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(8px)}}
+
+  /* STATS */
+  #stats{padding:0;background:var(--or)}
+  .stats-in{display:flex;justify-content:center;flex-wrap:wrap}
+  .stat{flex:1;min-width:130px;padding:32px 20px;text-align:center;border-right:1px solid rgba(10,10,10,.15)}
+  .stat:last-child{border-right:none}
+  .stat-n{font-family:'Playfair Display',serif;font-size:2.3rem;font-weight:600;color:#0A0A0A;display:block}
+  .stat-l{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(10,10,10,.6);margin-top:3px;display:block}
+
+  /* SEC */
+  section{padding:96px 48px}
+  .sec-ey{font-size:.67rem;letter-spacing:.35em;text-transform:uppercase;color:var(--or);margin-bottom:14px;display:block}
+  .sec-t{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3.1rem);font-weight:400;line-height:1.15;color:var(--txt);margin-bottom:18px}
+  .sec-t em{font-style:italic;color:var(--or)}
+  .sec-l{font-size:.92rem;line-height:1.9;color:var(--txt2);font-weight:300;max-width:520px}
+
+  /* SERVICES — equal cards with real photo bg */
+  #services{background:var(--bg2);padding-bottom:100px}
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin-top:60px;align-items:stretch}
+  .svc-card{
+    position:relative;min-height:420px;overflow:hidden;
+    display:flex;flex-direction:column;justify-content:flex-end;
+  }
+  /* REAL photo backgrounds via Unsplash — distinct image per service */
+  .bg-hammam{background:url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=700&q=80') center/cover no-repeat #2d1a0e}
+  .bg-wecare{background:url('https://images.unsplash.com/photo-1604654894610-df63bc536371?w=700&q=80') center/cover no-repeat #1a0e1a}
+  .bg-polygel{background:url('https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=700&q=80') center/cover no-repeat #0e1a12}
+  .bg-perm{background:url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=700&q=80') center/cover no-repeat #1a1208}
+  .bg-biab{background:url('https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?w=700&q=80') center/cover no-repeat #0a1018}
+  .bg-faux{background:url('https://images.unsplash.com/photo-1604654894610-df63bc536371?w=700&q=80') top/cover no-repeat #1a0a10}
+
+  /* decorative SVG pattern layer */
+  .svc-card-pat{position:absolute;inset:0;z-index:1;opacity:.07;background-image:repeating-conic-gradient(rgba(201,169,110,.4) 0% 25%,transparent 0% 50%);background-size:16px 16px}
+  /* gold line reveal */
+  .svc-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;z-index:4;background:var(--or);transform:scaleX(0);transition:transform .4s}
+  .svc-card:hover::after{transform:scaleX(1)}
+  /* overlay */
+  .svc-ov{position:absolute;inset:0;z-index:2;background:linear-gradient(to top,rgba(0,0,0,.92) 0%,rgba(0,0,0,.55) 50%,rgba(0,0,0,.15) 100%);transition:background .4s}
+  .svc-card:hover .svc-ov{background:linear-gradient(to top,rgba(0,0,0,.97) 0%,rgba(0,0,0,.65) 55%,rgba(0,0,0,.2) 100%)}
+  /* content — flex column so footer always at bottom */
+  .svc-con{position:relative;z-index:3;padding:0 26px 28px;display:flex;flex-direction:column;flex:1}
+  .svc-tag{display:inline-block;font-size:.58rem;letter-spacing:.22em;text-transform:uppercase;color:var(--or);border:1px solid rgba(201,169,110,.35);padding:3px 9px;margin-bottom:10px}
+  .svc-name{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:600;color:#fff;margin-bottom:7px;line-height:1.25}
+  .svc-desc{font-size:.8rem;line-height:1.72;color:rgba(255,255,255,.6);font-weight:300;max-height:0;overflow:hidden;transition:max-height .4s ease,opacity .35s;opacity:0;margin-bottom:0;flex:1}
+  .svc-card:hover .svc-desc{max-height:80px;opacity:1;margin-bottom:12px}
+  /* price + button always aligned at very bottom */
+  .svc-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;border-top:1px solid rgba(201,169,110,.18);margin-top:auto}
+  .svc-price{font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--or);font-weight:600;line-height:1;white-space:nowrap}
+  .svc-price span{font-size:.7rem;font-family:'Raleway',sans-serif;color:rgba(255,255,255,.45);font-weight:300;margin-left:2px}
+  .svc-btn{background:transparent;border:1px solid rgba(201,169,110,.45);color:var(--or);padding:8px 16px;font-family:'Raleway',sans-serif;font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;cursor:pointer;text-decoration:none;white-space:nowrap;transition:all .3s}
+  .svc-btn:hover{background:var(--or);color:#0A0A0A}
+
+  /* PACKS */
+  #packs{background:var(--bg);position:relative;overflow:hidden}
+  #packs::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(to right,transparent,var(--or),transparent)}
+  .packs-h{max-width:580px;margin-bottom:64px}
+  .packs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;align-items:stretch}
+  .pack{
+    border:1px solid var(--border);padding:38px 34px;
+    position:relative;overflow:hidden;background:var(--card-bg);
+    transition:all .4s;
+    /* flexbox so footer always at bottom */
+    display:flex;flex-direction:column;
+  }
+  .pack:hover{border-color:var(--or);background:rgba(201,169,110,.05);transform:translateY(-5px);box-shadow:0 20px 50px rgba(201,169,110,.07)}
+  .pack-badge{display:inline-block;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;padding:5px 13px;margin-bottom:24px}
+  .badge-gold{background:var(--or);color:#0A0A0A}
+  .badge-prem{background:transparent;border:1px solid var(--or);color:var(--or)}
+  .badge-vip{background:linear-gradient(90deg,var(--or),var(--or-l));color:#0A0A0A}
+  .badge-mari{background:transparent;border:1px solid #b8a0c8;color:#c8b0d8}
+  .pack-name{font-family:'Playfair Display',serif;font-size:1.85rem;font-weight:600;color:var(--txt);margin-bottom:6px}
+  .pack-tag{font-size:.78rem;color:var(--txt2);margin-bottom:28px;font-weight:300;letter-spacing:.08em}
+  .pack-ul{list-style:none;display:flex;flex-direction:column;gap:9px;flex:1;margin-bottom:0}
+  .pack-ul li{display:flex;align-items:flex-start;gap:11px;font-size:.82rem;color:var(--txt);line-height:1.6;font-weight:300}
+  .pack-ul li::before{content:'✦';color:var(--or);font-size:.58rem;margin-top:4px;flex-shrink:0}
+  .pack-ul li.gift{color:var(--or-l)}
+  /* footer: price + button aligned same row */
+  .pack-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:30px;padding-top:24px;border-top:1px solid var(--border)}
+  .pack-price{font-family:'Playfair Display',serif;font-size:2.5rem;color:var(--or);font-weight:600;line-height:1;white-space:nowrap}
+  .pack-price span{font-family:'Raleway',sans-serif;font-size:.75rem;color:var(--txt2);font-weight:300;margin-left:3px}
+  .pack-cta{display:inline-block;padding:12px 22px;border:1px solid var(--or);color:var(--or);text-decoration:none;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;white-space:nowrap;transition:all .3s;background:transparent;cursor:pointer;font-family:'Raleway',sans-serif}
+  .pack-cta:hover{background:var(--or);color:#0A0A0A}
+
+  /* EXP */
+  #experience{background:var(--bg2);display:grid;grid-template-columns:1fr 1fr;gap:0;padding:0;align-items:stretch}
+  .exp-vis{min-height:480px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;
+    background:repeating-conic-gradient(rgba(201,169,110,.06) 0% 25%,transparent 0% 50%) 0 0/40px 40px,
+    linear-gradient(135deg,rgba(201,169,110,.15) 0%,rgba(10,10,10,.8) 100%),#0e0a07}
+  .exp-ar{font-size:4.5rem;color:rgba(201,169,110,.22);font-family:'Noto Naskh Arabic',serif;display:block;text-align:center;margin-bottom:12px}
+  .exp-tl{font-family:'Playfair Display',serif;font-size:1.3rem;font-style:italic;color:var(--or);opacity:.8;text-align:center}
+  .exp-con{padding:72px 56px;display:flex;flex-direction:column;justify-content:center}
+  .why-list{margin-top:36px;display:flex;flex-direction:column;gap:26px}
+  .why-i{display:flex;gap:18px;align-items:flex-start}
+  .why-n{font-family:'Playfair Display',serif;font-size:1.9rem;color:rgba(201,169,110,.22);font-weight:600;line-height:1;flex-shrink:0;width:38px}
+  .why-t h4{font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--txt);margin-bottom:5px}
+  .why-t p{font-size:.82rem;color:var(--txt2);line-height:1.8;font-weight:300}
+
+  /* GALLERY */
+  #gallery{background:var(--bg3);color:var(--txt)}
+  .gal-grid{margin-top:52px;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,220px);gap:4px}
+  .gal-item{position:relative;overflow:hidden;cursor:pointer;display:flex;align-items:flex-end}
+  .gal-item:first-child{grid-row:span 2}
+  /* Gallery with real images */
+  .g1{background:url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&q=80') center/cover no-repeat;background-color:#2d1a0e}
+  .g2{background:url('https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80') center/cover no-repeat;background-color:#1a0e1a}
+  .g3{background:url('https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=600&q=80') center/cover no-repeat;background-color:#0e1812}
+  .g4{background:url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600&q=80') center/cover no-repeat;background-color:#18100e}
+  .g5{background:url('https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?w=600&q=80') center/cover no-repeat;background-color:#0a1018}
+  .gal-label{position:relative;z-index:2;padding:16px 18px;width:100%;background:linear-gradient(to top,rgba(0,0,0,.85),transparent);display:flex;align-items:center;gap:8px}
+  .gal-label span{font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.85)}
+  .gal-overlay{position:absolute;inset:0;background:rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .3s;z-index:3}
+  .gal-item:hover .gal-overlay{opacity:1}
+  .gal-play{width:50px;height:50px;border:1px solid rgba(255,255,255,.75);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.1rem}
+  .ig-cta{margin-top:36px;text-align:center}
+  .ig-link{display:inline-flex;align-items:center;gap:9px;color:var(--txt2);font-size:.77rem;letter-spacing:.15em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--txt2);padding-bottom:3px;transition:all .3s}
+  .ig-link:hover{color:var(--or);border-color:var(--or)}
+
+  /* TESTIMONIALS */
+  #temoignages{background:var(--bg);padding:96px 48px}
+  .t-head{text-align:center;margin-bottom:64px}
+  .t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .t-card{background:var(--card-bg);border:1px solid var(--border);border-radius:3px;padding:32px 28px;display:flex;flex-direction:column;gap:20px;transition:all .35s}
+  .t-card:hover{border-color:rgba(201,169,110,.45);transform:translateY(-4px)}
+  .t-top{display:flex;justify-content:space-between;align-items:flex-start}
+  .t-q{width:34px;height:34px;background:rgba(201,169,110,.12);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--or);font-family:'Playfair Display',serif;font-size:1.3rem;font-style:italic;padding-bottom:3px;flex-shrink:0}
+  .t-stars{display:flex;gap:2px}
+  .t-stars span{color:var(--or);font-size:.95rem}
+  .t-txt{font-family:'Playfair Display',serif;font-size:.92rem;font-style:italic;color:var(--txt);line-height:1.85;flex:1}
+  .t-foot{display:flex;align-items:center;gap:12px;border-top:1px solid var(--border);padding-top:18px}
+  .t-av{width:44px;height:44px;border-radius:50%;flex-shrink:0;border:1.5px solid rgba(201,169,110,.35);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:1rem;font-style:italic;font-weight:600}
+  .av1{background:linear-gradient(135deg,#3d2211,#2d1a0e);color:var(--or)}
+  .av2{background:linear-gradient(135deg,#1a0e1a,#2d1a2d);color:#c8b0d8}
+  .av3{background:linear-gradient(135deg,#0e1812,#1a2d1a);color:#90c890}
+  .av4{background:linear-gradient(135deg,#181008,#2a1c0c);color:var(--or)}
+  .t-info{flex:1}
+  .t-name{font-size:.82rem;font-weight:500;color:var(--txt);letter-spacing:.04em}
+  .t-loc{font-size:.68rem;color:var(--txt2);letter-spacing:.1em}
+  .t-vrf{display:flex;align-items:center;gap:3px;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--or);opacity:.75;white-space:nowrap}
+  .t-vrf svg{width:11px;height:11px}
+
+  /* COMMENT FORM */
+  .cf-wrap{max-width:640px;margin:56px auto 0;border:1px solid var(--border);padding:38px 34px;background:var(--card-bg)}
+  .cf-title{font-family:'Playfair Display',serif;font-size:1.15rem;color:var(--txt);margin-bottom:22px;font-style:italic}
+  .cf-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+  .cf-field{display:flex;flex-direction:column;gap:5px;margin-bottom:14px}
+  .cf-field label{font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:var(--txt2)}
+  .cf-field input,.cf-field textarea{background:rgba(201,169,110,.04);border:1px solid var(--border);color:var(--txt);padding:11px 14px;font-family:'Raleway',sans-serif;font-size:.82rem;outline:none;transition:border .3s;-webkit-appearance:none}
+  .cf-field input:focus,.cf-field textarea:focus{border-color:var(--or)}
+  .cf-field textarea{resize:vertical;min-height:90px}
+  .star-pk{display:flex;gap:5px}
+  .star-pk span{font-size:1.35rem;cursor:pointer;color:rgba(201,169,110,.3);transition:color .2s}
+  .star-pk span.lit{color:var(--or)}
+  .cf-sub{background:var(--or);color:#0A0A0A;border:none;padding:13px 34px;font-family:'Raleway',sans-serif;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;cursor:pointer;margin-top:6px;transition:all .3s}
+  .cf-sub:hover{background:var(--or-l)}
+
+  /* CONTACT */
+  #contact{background:var(--or);color:#0A0A0A;padding:76px 48px;text-align:center;position:relative;overflow:hidden}
+  #contact::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(45deg,rgba(10,10,10,.04) 0,rgba(10,10,10,.04) 1px,transparent 0,transparent 50%),repeating-linear-gradient(-45deg,rgba(10,10,10,.04) 0,rgba(10,10,10,.04) 1px,transparent 0,transparent 50%);background-size:22px 22px}
+  .ct-in{position:relative;z-index:1}
+  #contact .sec-ey{color:rgba(10,10,10,.5)}
+  #contact .sec-t{color:#0A0A0A;text-align:center}
+  #contact .sec-t em{color:rgba(10,10,10,.65)}
+  .ct-info{display:flex;justify-content:center;flex-wrap:wrap;gap:36px;margin:44px 0}
+  .ct-it{display:flex;flex-direction:column;align-items:center;gap:6px}
+  .ct-l{font-size:.62rem;letter-spacing:.25em;text-transform:uppercase;color:rgba(10,10,10,.5)}
+  .ct-v{font-family:'Playfair Display',serif;font-size:1.05rem;color:#0A0A0A}
+  .ct-v a{color:#0A0A0A;text-decoration:none}
+  .btn-dk{background:#0A0A0A;color:var(--or);padding:16px 44px;font-family:'Raleway',sans-serif;font-size:.77rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;border:none;cursor:pointer;text-decoration:none;display:inline-block;transition:all .3s}
+  .btn-dk:hover{background:#1a120a;transform:translateY(-2px)}
+
+  /* FOOTER */
+  footer{background:#050505;padding:44px 48px;border-top:1px solid rgba(201,169,110,.1)}
+  [data-theme="light"] footer{background:#d8ccb8}
+  .ft-in{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px}
+  .ft-logo{font-family:'Playfair Display',serif;font-size:1.25rem;font-style:italic;color:var(--or)}
+  .ft-links{display:flex;gap:24px;flex-wrap:wrap}
+  .ft-links a{color:var(--txt2);text-decoration:none;font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;transition:color .3s}
+  .ft-links a:hover{color:var(--or)}
+  .ft-copy{font-size:.67rem;color:var(--taupe)}
+
+  /* MOBILE MENU */
+  .mob-menu{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(10,10,10,.98);z-index:200;flex-direction:column;align-items:center;justify-content:center;gap:28px}
+  .mob-menu.open{display:flex}
+  .mob-menu a{color:var(--creme);text-decoration:none;font-family:'Playfair Display',serif;font-size:1.7rem;font-style:italic;transition:color .3s}
+  .mob-menu a:hover{color:var(--or)}
+  .mob-close{position:absolute;top:22px;right:22px;font-size:1.4rem;color:var(--or);cursor:pointer;background:none;border:none}
+
+  /* REVEAL */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.visible{opacity:1;transform:translateY(0)}
+
+  /* RESPONSIVE */
+  @media(max-width:1100px){.svc-grid{grid-template-columns:repeat(2,1fr)}.t-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:800px){
+    section{padding:68px 20px}
+    nav{padding:16px 20px}
+    .nav-links,.nav-cta{display:none}
+    .hamburger{display:flex}
+    .svc-grid{grid-template-columns:1fr}
+    .svc-card{height:340px}
+    .svc-desc{max-height:80px;opacity:1;margin-bottom:10px}
+    #experience{grid-template-columns:1fr}
+    .exp-vis{min-height:200px}
+    .exp-con{padding:44px 20px}
+    .gal-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+    .gal-item:first-child{grid-row:span 1}
+    .t-grid{grid-template-columns:1fr}
+    .cf-row{grid-template-columns:1fr}
+    .ft-in{flex-direction:column;text-align:center}
+    .packs-grid{grid-template-columns:1fr}
+  }
+  @media(max-width:480px){
+    .hero-t{font-size:2.7rem}
+    .eyebrow::before,.eyebrow::after{display:none}
+    .gal-grid{grid-template-columns:1fr}
+  }
+  </style>
+</head>
+<body>
+
+<!-- MOBILE MENU -->
+<div class="mob-menu" id="mobMenu">
+  <button class="mob-close" onclick="closeMob()">✕</button>
+  <a href="#services" onclick="closeMob()">Soins</a>
+  <a href="#packs" onclick="closeMob()">Packs</a>
+  <a href="#gallery" onclick="closeMob()">Galerie</a>
+  <a href="#temoignages" onclick="closeMob()">Avis</a>
+  <a href="#contact" onclick="closeMob()">Contact</a>
+</div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a class="nav-logo" href="#">Aura<small>Beauty</small></a>
+  <ul class="nav-links">
+    <li><a href="#services">Soins</a></li>
+    <li><a href="#packs">Packs</a></li>
+    <li><a href="#gallery">Galerie</a></li>
+    <li><a href="#temoignages">Avis</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="toggle-btn" onclick="toggleTheme()" id="themeBtn">☀ Clair</button>
+    <button class="toggle-btn" onclick="toggleLang()" id="langBtn">ع AR</button>
+    <a class="nav-cta" href="#contact">Réserver</a>
+    <button class="hamburger" onclick="openMob()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-pat"></div>
+  <div class="steam s1"></div><div class="steam s2"></div><div class="steam s3"></div>
+  <div class="hero-c">
+    <span class="eyebrow" data-fr="Casablanca · Roches Noires" data-ar="الدار البيضاء · الصخور السوداء">Casablanca · Roches Noires</span>
+    <h1 class="hero-t" data-fr="Rituel de<br><em>beauté dorée</em>" data-ar="طقوس<br><em>الجمال الذهبي</em>">
+      Rituel de<br><em>beauté dorée</em>
+    </h1>
+    <p class="hero-sub" data-fr="Hammam traditionnel · Soins du corps · Ongles · Cheveux<br><strong>Un sanctuaire de sérénité au cœur de Casa</strong>" data-ar="الحمام التقليدي · العناية بالجسم · الأظافر · الشعر<br><strong>ملاذ للراحة في قلب الدار البيضاء</strong>">
+      Hammam traditionnel · Soins du corps · Ongles · Cheveux<br>
+      <strong>Un sanctuaire de sérénité au cœur de Casa</strong>
+    </p>
+    <div class="btns">
+      <a class="btn-p" href="#packs" data-fr="Découvrir nos packs" data-ar="اكتشفي عروضنا">Découvrir nos packs</a>
+      <a class="btn-g" href="#contact" data-fr="Prendre rendez-vous" data-ar="حجز موعد">Prendre rendez-vous</a>
+    </div>
+  </div>
+  <div class="scroll-ind" data-fr="Découvrir" data-ar="اكتشفي">Découvrir</div>
+</section>
+
+<!-- STATS -->
+<div id="stats">
+  <div class="stats-in">
+    <div class="stat"><span class="stat-n">500+</span><span class="stat-l" data-fr="Clientes comblées" data-ar="عميلة سعيدة">Clientes comblées</span></div>
+    <div class="stat"><span class="stat-n">8+</span><span class="stat-l" data-fr="Soins disponibles" data-ar="خدمة متاحة">Soins disponibles</span></div>
+    <div class="stat"><span class="stat-n">4</span><span class="stat-l" data-fr="Packs tout inclus" data-ar="باقة شاملة">Packs tout inclus</span></div>
+    <div class="stat"><span class="stat-n">100%</span><span class="stat-l" data-fr="Produits de qualité" data-ar="منتجات عالية الجودة">Produits de qualité</span></div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="reveal">
+    <span class="sec-ey" data-fr="Nos soins" data-ar="خدماتنا">Nos soins</span>
+    <h2 class="sec-t" data-fr="Une gamme complète<br><em>pour sublimer votre beauté</em>" data-ar="مجموعة متكاملة<br><em>لإبراز جمالك</em>">
+      Une gamme complète<br><em>pour sublimer votre beauté</em>
+    </h2>
+    <p class="sec-l" data-fr="Du hammam traditionnel aux soins des ongles les plus tendance — chaque prestation réalisée avec soin pour vous." data-ar="من الحمام التقليدي إلى أحدث تقنيات الأظافر — كل خدمة تُقدَّم باهتمام واحترافية.">
+      Du hammam traditionnel aux soins des ongles les plus tendance — chaque prestation réalisée avec soin pour vous.
+    </p>
+  </div>
+  <div class="svc-grid">
+
+    <div class="svc-card bg-hammam reveal">
+      <div class="svc-card-pat"></div>
+      <div class="svc-ov"></div>
+      <div class="svc-con">
+        <span class="svc-tag" data-fr="Bien-être" data-ar="عافية">Bien-être</span>
+        <div class="svc-name" data-fr="Hammam & Gommage" data-ar="الحمام والتقشير">Hammam & Gommage</div>
+        <div class="svc-desc" data-fr="Rituel ancestral de purification : savonnage, gommage au kessa, vapeur enveloppante." data-ar="طقوس التنقية العريقة: الصابون البلدي، التقشير بالكيس، بخار مرطّب.">Rituel ancestral de purification : savonnage, gommage au kessa, vapeur enveloppante.</div>
+        <div class="svc-footer">
+          <div class="svc-price" data-fr="Sur devis <span>/ séance</span>" data-ar="حسب الطلب <span>/ جلسة</span>">Sur devis <span>/ séance</span></div>
+          <a class="svc-btn" href="#contact" data-fr="Réserver" data-ar="احجزي">Réserver</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="svc-card bg-wecare reveal">
+      <div class="svc-card-pat"></div>
+      <div class="svc-ov"></div>
+      <div class="svc-con">
+        <span class="svc-tag" data-fr="Ongles" data-ar="أظافر">Ongles</span>
+        <div class="svc-name" data-fr="Wecare Manucure" data-ar="مانيكير Wecare">Wecare Manucure</div>
+        <div class="svc-desc" data-fr="Manucure sèche + pose Wecare + Semilac. Finition impeccable, tenue longue durée." data-ar="مانيكير جاف + تركيب Wecare + Semilac. نتيجة مثالية وديمومة طويلة.">Manucure sèche + pose Wecare + Semilac. Finition impeccable, tenue longue durée.</div>
+        <div class="svc-footer">
+          <div class="svc-price">200 <span>Dhs</span></div>
+          <a class="svc-btn" href="#contact" data-fr="Réserver" data-ar="احجزي">Réserver</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="svc-card bg-polygel reveal">
+      <div class="svc-card-pat"></div>
+      <div class="svc-ov"></div>
+      <div class="svc-con">
+        <span class="svc-tag" data-fr="Ongles" data-ar="أظافر">Ongles</span>
+        <div class="svc-name" data-fr="Polygel Premium" data-ar="بوليجيل بريميوم">Polygel Premium</div>
+        <div class="svc-desc" data-fr="Manucure sèche + pose polygel permanent + Semilac Chaplan. Ongles sculptés pour des semaines." data-ar="مانيكير جاف + تركيب بوليجيل دائم + Semilac Chaplan. أظافر مثالية لأسابيع.">Manucure sèche + pose polygel permanent + Semilac Chaplan. Ongles sculptés pour des semaines.</div>
+        <div class="svc-footer">
+          <div class="svc-price">300 <span>Dhs</span></div>
+          <a class="svc-btn" href="#contact" data-fr="Réserver" data-ar="احجزي">Réserver</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="svc-card bg-perm reveal">
+      <div class="svc-card-pat"></div>
+      <div class="svc-ov"></div>
+      <div class="svc-con">
+        <span class="svc-tag" data-fr="Ongles" data-ar="أظافر">Ongles</span>
+        <div class="svc-name" data-fr="Permanente" data-ar="طلاء دائم">Permanente</div>
+        <div class="svc-desc" data-fr="Pose permanente soignée pour un résultat durable et naturellement élégant." data-ar="تركيب دقيق للطلاء الدائم لنتيجة راقية وطبيعية.">Pose permanente soignée pour un résultat durable et naturellement élégant.</div>
+        <div class="svc-footer">
+          <div class="svc-price">299 <span>Dhs</span></div>
+          <a class="svc-btn" href="#contact" data-fr="Réserver" data-ar="احجزي">Réserver</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="svc-card bg-biab reveal">
+      <div class="svc-card-pat"></div>
+      <div class="svc-ov"></div>
+      <div class="svc-con">
+        <span class="svc-tag" data-fr="Ongles" data-ar="أظافر">Ongles</span>
+        <div class="svc-name">BIAB</div>
+        <div class="svc-desc" data-fr="Builder In A Bottle — technique renforçante pour des ongles naturels solides et impeccables." data-ar="BIAB — تقنية تقوية الأظافر الطبيعية لمظهر صحي ومثالي.">Builder In A Bottle — technique renforçante pour des ongles naturels solides et impeccables.</div>
+        <div class="svc-footer">
+          <div class="svc-price">180 <span>Dhs</span></div>
+          <a class="svc-btn" href="#contact" data-fr="Réserver" data-ar="احجزي">Réserver</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="svc-card bg-faux reveal">
+      <div class="svc-card-pat"></div>
+      <div class="svc-ov"></div>
+      <div class="svc-con">
+        <span class="svc-tag" data-fr="Ongles" data-ar="أظافر">Ongles</span>
+        <div class="svc-name" data-fr="Faux Ongles" data-ar="أظافر صناعية">Faux Ongles</div>
+        <div class="svc-desc" data-fr="Pose de faux ongles sur mesure, naturels et résistants pour un look irréprochable." data-ar="تركيب أظافر صناعية مخصصة، طبيعية المظهر وصامدة.">Pose de faux ongles sur mesure, naturels et résistants pour un look irréprochable.</div>
+        <div class="svc-footer">
+          <div class="svc-price">150 <span>Dhs</span></div>
+          <a class="svc-btn" href="#contact" data-fr="Réserver" data-ar="احجزي">Réserver</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PACKS -->
+<section id="packs">
+  <div class="packs-h reveal">
+    <span class="sec-ey" data-fr="Packs tout inclus" data-ar="باقات شاملة">Packs tout inclus</span>
+    <h2 class="sec-t" data-fr="L'expérience <em>complète</em>" data-ar="التجربة <em>الكاملة</em>">L'expérience <em>complète</em></h2>
+    <p class="sec-l" data-fr="Quatre formules pensées pour vous offrir une parenthèse de bien-être absolue, à un prix exceptionnel." data-ar="أربع باقات مصممة لمنحك لحظة رفاهية لا تُنسى بسعر استثنائي.">
+      Quatre formules pensées pour vous offrir une parenthèse de bien-être absolue, à un prix exceptionnel.
+    </p>
+  </div>
+  <div class="packs-grid">
+
+    <!-- PACK GOLD -->
+    <div class="pack reveal">
+      <div class="pack-badge badge-gold">⭐ Pack Gold</div>
+      <div class="pack-name" data-fr="Gold" data-ar="الذهبية">Gold</div>
+      <div class="pack-tag" data-fr="Soin cheveux · Corps · Beauté" data-ar="عناية بالشعر · الجسم · الجمال">Soin cheveux · Corps · Beauté</div>
+      <ul class="pack-ul">
+        <li data-fr="Soin cheveux profond" data-ar="عناية عميقة بالشعر">Soin cheveux profond</li>
+        <li data-fr="Brushing expert" data-ar="بروشينج احترافي">Brushing expert</li>
+        <li data-fr="Pédicure soignée" data-ar="باديكير دقيق">Pédicure soignée</li>
+        <li data-fr="Gommage savonnage fleur d'oranger" data-ar="تقشير بصابون زهر البرتقال">Gommage savonnage fleur d'oranger</li>
+        <li class="gift" data-fr="🎁 Gant de kessa offert" data-ar="🎁 كيس التقشير هدية">🎁 Gant de kessa offert</li>
+      </ul>
+      <div class="pack-foot">
+        <div class="pack-price">399 <span>Dhs</span></div>
+        <a class="pack-cta" href="#contact" data-fr="Réserver" data-ar="احجزي">Réserver</a>
+      </div>
+    </div>
+
+    <!-- PACK PREMIUM -->
+    <div class="pack reveal">
+      <div class="pack-badge badge-prem">💎 Pack Premium</div>
+      <div class="pack-name" data-fr="Premium" data-ar="بريميوم">Premium</div>
+      <div class="pack-tag" data-fr="L'expérience hammam ultime" data-ar="تجربة الحمام الفاخرة">L'expérience hammam ultime</div>
+      <ul class="pack-ul">
+        <li data-fr="Hammam complet" data-ar="حمام كامل">Hammam complet</li>
+        <li data-fr="Gommage savon rouge" data-ar="تقشير بالصابون الأحمر">Gommage savon rouge</li>
+        <li data-fr="Savonnage aakar fassi traditionnel" data-ar="تصبين بالعاقر الفاسي التقليدي">Savonnage aakar fassi traditionnel</li>
+        <li data-fr="Coupe & brushing" data-ar="قص وبروشينج">Coupe & brushing</li>
+        <li data-fr="Manucure + pédicure + vernis normal" data-ar="مانيكير + باديكير + طلاء عادي">Manucure + pédicure + vernis normal</li>
+        <li data-fr="Shampooing + masque capillaire" data-ar="شامبو + قناع للشعر">Shampooing + masque capillaire</li>
+        <li data-fr="Sortie de bain luxueuse" data-ar="روب حمام فاخر">Sortie de bain luxueuse</li>
+        <li data-fr="Sidi Ali + dattes" data-ar="سيدي علي + تمور">Sidi Ali + dattes</li>
+        <li class="gift" data-fr="🎁 Gant de kessa offert" data-ar="🎁 كيس التقشير هدية">🎁 Gant de kessa offert</li>
+      </ul>
+      <div class="pack-foot">
+        <div class="pack-price">399 <span>Dhs</span></div>
+        <a class="pack-cta" href="#contact" data-fr="Réserver" data-ar="احجزي">Réserver</a>
+      </div>
+    </div>
+
+    <!-- PACK VIP -->
+    <div class="pack reveal">
+      <div class="pack-badge badge-vip">👑 Pack VIP</div>
+      <div class="pack-name" data-fr="VIP" data-ar="في آي بي">VIP</div>
+      <div class="pack-tag" data-fr="Luxe absolu · Pour vous chouchouter" data-ar="الرفاهية المطلقة · لتدليل نفسك">Luxe absolu · Pour vous chouchouter</div>
+      <ul class="pack-ul">
+        <li data-fr="Hammam + gommage savon rouge" data-ar="حمام + تقشير صابون أحمر">Hammam + gommage savon rouge</li>
+        <li data-fr="Masque corps argile blanche" data-ar="قناع جسم بالطين الأبيض">Masque corps argile blanche</li>
+        <li data-fr="Soin visage hydratant" data-ar="علاج وجه مرطّب">Soin visage hydratant</li>
+        <li data-fr="Coupe + brushing + soin kératine" data-ar="قص + بروشينج + علاج بالكيراتين">Coupe + brushing + soin kératine</li>
+        <li data-fr="Manucure + pédicure + polygel" data-ar="مانيكير + باديكير + بوليجيل">Manucure + pédicure + polygel</li>
+        <li data-fr="Massage relaxant 30 min" data-ar="مساج استرخاء ٣٠ دقيقة">Massage relaxant 30 min</li>
+        <li data-fr="Plateau dattes, amandes & rose" data-ar="طبق تمور، لوز وورد">Plateau dattes, amandes & rose</li>
+        <li class="gift" data-fr="🎁 Coffret produits offert" data-ar="🎁 طقم منتجات هدية">🎁 Coffret produits offert</li>
+      </ul>
+      <div class="pack-foot">
+        <div class="pack-price">599 <span>Dhs</span></div>
+        <a class="pack-cta" href="#contact" data-fr="Réserver" data-ar="احجزي">Réserver</a>
+      </div>
+    </div>
+
+    <!-- PACK MARIAGE -->
+    <div class="pack reveal">
+      <div class="pack-badge badge-mari">💍 Pack Mariée</div>
+      <div class="pack-name" data-fr="Mariée" data-ar="العروس">Mariée</div>
+      <div class="pack-tag" data-fr="Le plus beau jour de votre vie" data-ar="أجمل يوم في حياتك">Le plus beau jour de votre vie</div>
+      <ul class="pack-ul">
+        <li data-fr="Hammam rituel + gommage complet" data-ar="حمام طقوسي + تقشير كامل">Hammam rituel + gommage complet</li>
+        <li data-fr="Savonnage beldi + aakar fassi" data-ar="تصبين بلدي + عاقر فاسي">Savonnage beldi + aakar fassi</li>
+        <li data-fr="Soin corps lait d'argan" data-ar="عناية الجسم بحليب الأرغان">Soin corps lait d'argan</li>
+        <li data-fr="Coiffure + mise en plis mariée" data-ar="تصفيف شعر العروس">Coiffure + mise en plis mariée</li>
+        <li data-fr="Maquillage + sourcils" data-ar="مكياج + تشكيل الحواجب">Maquillage + sourcils</li>
+        <li data-fr="Manucure + pédicure + gel couleur" data-ar="مانيكير + باديكير + جل ملون">Manucure + pédicure + gel couleur</li>
+        <li data-fr="Henna pieds & mains (modèle simple)" data-ar="حناء يدين ورجلين (نموذج بسيط)">Henna pieds & mains (modèle simple)</li>
+        <li data-fr="Sidi Ali + pâtisseries marocaines" data-ar="سيدي علي + حلويات مغربية">Sidi Ali + pâtisseries marocaines</li>
+        <li class="gift" data-fr="🎁 Gant kessa + cadeau surprise" data-ar="🎁 كيس تقشير + هدية مفاجأة">🎁 Gant kessa + cadeau surprise</li>
+      </ul>
+      <div class="pack-foot">
+        <div class="pack-price">799 <span>Dhs</span></div>
+        <a class="pack-cta" href="#contact" data-fr="Réserver" data-ar="احجزي">Réserver</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" style="padding:0">
+  <div class="exp-vis">
+    <div>
+      <span class="exp-ar">أورا بيوتي</span>
+      <span class="exp-tl" data-fr="L'art du soin marocain" data-ar="فن العناية المغربية">L'art du soin marocain</span>
+    </div>
+  </div>
+  <div class="exp-con">
+    <span class="sec-ey" data-fr="Notre philosophie" data-ar="فلسفتنا">Notre philosophie</span>
+    <h2 class="sec-t" data-fr="Pourquoi choisir <em>Aura Beauty ?</em>" data-ar="لماذا تختارين <em>أورا بيوتي؟</em>">Pourquoi choisir <em>Aura Beauty ?</em></h2>
+    <div class="why-list">
+      <div class="why-i reveal">
+        <span class="why-n">01</span>
+        <div class="why-t">
+          <h4 data-fr="Rituels authentiques" data-ar="طقوس أصيلة">Rituels authentiques</h4>
+          <p data-fr="Nos soins s'inspirent des traditions hammam marocaines avec des produits naturels : savon beldi, aakar fassi, fleur d'oranger." data-ar="خدماتنا مستوحاة من تقاليد الحمام المغربي الأصيل بمنتجات طبيعية: الصابون البلدي، العاقر الفاسي، زهر البرتقال.">Nos soins s'inspirent des traditions hammam marocaines avec des produits naturels : savon beldi, aakar fassi, fleur d'oranger.</p>
+        </div>
+      </div>
+      <div class="why-i reveal">
+        <span class="why-n">02</span>
+        <div class="why-t">
+          <h4 data-fr="Expertise & précision" data-ar="الخبرة والدقة">Expertise & précision</h4>
+          <p data-fr="Chaque prestation est réalisée avec professionnalisme — des mains expertes pour un résultat impeccable à chaque visite." data-ar="كل خدمة تُقدَّم باحترافية — أيدٍ خبيرة لنتيجة لا تشوبها شائبة في كل زيارة.">Chaque prestation est réalisée avec professionnalisme — des mains expertes pour un résultat impeccable à chaque visite.</p>
+        </div>
+      </div>
+      <div class="why-i reveal">
+        <span class="why-n">03</span>
+        <div class="why-t">
+          <h4 data-fr="Cadre élégant & sérénité" data-ar="فضاء راقٍ وهادئ">Cadre élégant & sérénité</h4>
+          <p data-fr="Un espace pensé pour le bien-être, la sérénité et la féminité — votre moment rien qu'à vous, à Roches Noires." data-ar="فضاء مُعدّ للراحة والسكينة والأنوثة — لحظتك الخاصة في الصخور السوداء.">Un espace pensé pour le bien-être, la sérénité et la féminité — votre moment rien qu'à vous, à Roches Noires.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="reveal">
+    <span class="sec-ey" data-fr="Notre univers" data-ar="عالمنا">Notre univers</span>
+    <h2 class="sec-t" data-fr="Derrière les portes <em>d'Aura Beauty</em>" data-ar="خلف أبواب <em>أورا بيوتي</em>">Derrière les portes <em>d'Aura Beauty</em></h2>
+    <p class="sec-l" data-fr="Découvrez nos réalisations, ambiances et moments de beauté. Retrouvez-nous aussi sur Instagram." data-ar="اكتشفي أعمالنا وأجواءنا ولحظاتنا الجمالية. تابعينا أيضاً على إنستغرام.">
+      Découvrez nos réalisations, ambiances et moments de beauté. Retrouvez-nous aussi sur Instagram.
+    </p>
+  </div>
+  <div class="gal-grid reveal">
+    <div class="gal-item g1">
+      <div class="gal-overlay"><div class="gal-play">▶</div></div>
+      <div class="gal-label"><span data-fr="🫧 Hammam & Gommage" data-ar="🫧 الحمام والتقشير">🫧 Hammam & Gommage</span></div>
+    </div>
+    <div class="gal-item g2">
+      <div class="gal-overlay"><div class="gal-play">▶</div></div>
+      <div class="gal-label"><span data-fr="💅 Soins Ongles" data-ar="💅 عناية الأظافر">💅 Soins Ongles</span></div>
+    </div>
+    <div class="gal-item g3">
+      <div class="gal-overlay"><div class="gal-play">▶</div></div>
+      <div class="gal-label"><span data-fr="✨ Pack Gold" data-ar="✨ الباقة الذهبية">✨ Pack Gold</span></div>
+    </div>
+    <div class="gal-item g4">
+      <div class="gal-overlay"><div class="gal-play">▶</div></div>
+      <div class="gal-label"><span data-fr="💇 Soins Cheveux" data-ar="💇 عناية الشعر">💇 Soins Cheveux</span></div>
+    </div>
+    <div class="gal-item g5">
+      <div class="gal-overlay"><div class="gal-play">▶</div></div>
+      <div class="gal-label"><span data-fr="🌹 Pack Premium" data-ar="🌹 الباقة المميزة">🌹 Pack Premium</span></div>
+    </div>
+  </div>
+  <div class="ig-cta reveal">
+    <a class="ig-link" href="https://instagram.com" target="_blank" rel="noopener">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5" fill="currentColor"/></svg>
+      <span data-fr="Voir toutes nos vidéos sur Instagram" data-ar="شاهدي كل فيديوهاتنا على إنستغرام">Voir toutes nos vidéos sur Instagram</span>
+    </a>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="temoignages">
+  <div class="t-head reveal">
+    <span class="sec-ey" data-fr="Avis clients" data-ar="آراء عميلاتنا">Avis clients</span>
+    <h2 class="sec-t" data-fr="Ce que disent <em>nos clientes</em>" data-ar="ما تقوله <em>عميلاتنا</em>">Ce que disent <em>nos clientes</em></h2>
+  </div>
+  <div class="t-grid">
+
+    <div class="t-card reveal">
+      <div class="t-top">
+        <div class="t-q">"</div>
+        <div class="t-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      </div>
+      <div class="t-txt" data-fr="Un vrai moment de paradis. Le pack Premium est incroyable — le gommage savon rouge, le brushing, tout était parfait. Je reviendrai sans hésiter !" data-ar="لحظة رائعة حقاً. الباقة المميزة رائعة — التقشير بالصابون الأحمر، البروشينج، كل شيء كان مثالياً. سأعود بالتأكيد!">
+        Un vrai moment de paradis. Le pack Premium est incroyable — le gommage savon rouge, le brushing, tout était parfait. Je reviendrai sans hésiter !
+      </div>
+      <div class="t-foot">
+        <div class="t-av av1">F</div>
+        <div class="t-info">
+          <div class="t-name">Fatima Z.</div>
+          <div class="t-loc" data-fr="Casablanca · Pack Premium" data-ar="الدار البيضاء · الباقة المميزة">Casablanca · Pack Premium</div>
+        </div>
+        <div class="t-vrf">
+          <svg viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5.5" stroke="currentColor" stroke-width="1"/><path d="M3.5 6L5.5 8L8.5 4.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span data-fr="Vérifiée" data-ar="موثّقة">Vérifiée</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="t-card reveal">
+      <div class="t-top">
+        <div class="t-q">"</div>
+        <div class="t-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      </div>
+      <div class="t-txt" data-fr="La pose polygel est magnifique et tient depuis 3 semaines. L'accueil est chaleureux, l'endroit est élégant. Mon nouveau salon préféré !" data-ar="تركيب البوليجيل رائع ويدوم ٣ أسابيع. الاستقبال دافئ والمكان أنيق. صالونتي المفضلة الجديدة!">
+        La pose polygel est magnifique et tient depuis 3 semaines. L'accueil est chaleureux, l'endroit est élégant. Mon nouveau salon préféré !
+      </div>
+      <div class="t-foot">
+        <div class="t-av av2">S</div>
+        <div class="t-info">
+          <div class="t-name">Salma B.</div>
+          <div class="t-loc" data-fr="Casablanca · Polygel Premium" data-ar="الدار البيضاء · بوليجيل بريميوم">Casablanca · Polygel Premium</div>
+        </div>
+        <div class="t-vrf">
+          <svg viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5.5" stroke="currentColor" stroke-width="1"/><path d="M3.5 6L5.5 8L8.5 4.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span data-fr="Vérifiée" data-ar="موثّقة">Vérifiée</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="t-card reveal">
+      <div class="t-top">
+        <div class="t-q">"</div>
+        <div class="t-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      </div>
+      <div class="t-txt" data-fr="Le Pack Gold à 399 Dhs est un vrai bon plan — soin cheveux, brushing, pédicure et gommage. On repart transformée et rayonnante !" data-ar="باقة الذهب بـ٣٩٩ درهم صفقة رائعة — عناية الشعر، البروشينج، الباديكير والتقشير. تغادرين وأنتِ متجددة ومتألقة!">
+        Le Pack Gold à 399 Dhs est un vrai bon plan — soin cheveux, brushing, pédicure et gommage. On repart transformée et rayonnante !
+      </div>
+      <div class="t-foot">
+        <div class="t-av av3">K</div>
+        <div class="t-info">
+          <div class="t-name">Khadija M.</div>
+          <div class="t-loc" data-fr="Ain Diab · Pack Gold" data-ar="عين الذئاب · الباقة الذهبية">Ain Diab · Pack Gold</div>
+        </div>
+        <div class="t-vrf">
+          <svg viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5.5" stroke="currentColor" stroke-width="1"/><path d="M3.5 6L5.5 8L8.5 4.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span data-fr="Vérifiée" data-ar="موثّقة">Vérifiée</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="t-card reveal">
+      <div class="t-top">
+        <div class="t-q">"</div>
+        <div class="t-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      </div>
+      <div class="t-txt" data-fr="Le Pack Mariée était absolument magique. La henna, le hammam, la coiffure... tout parfait le jour J. Merci infiniment Aura Beauty !" data-ar="باقة العروس كانت سحرية تماماً. الحناء، الحمام، تصفيف الشعر... كل شيء مثالي في يوم العرس. شكراً أورا بيوتي!">
+        Le Pack Mariée était absolument magique. La henna, le hammam, la coiffure... tout parfait le jour J. Merci infiniment Aura Beauty !
+      </div>
+      <div class="t-foot">
+        <div class="t-av av4">N</div>
+        <div class="t-info">
+          <div class="t-name">Nadia R.</div>
+          <div class="t-loc" data-fr="Casablanca · Pack Mariée" data-ar="الدار البيضاء · باقة العروس">Casablanca · Pack Mariée</div>
+        </div>
+        <div class="t-vrf">
+          <svg viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5.5" stroke="currentColor" stroke-width="1"/><path d="M3.5 6L5.5 8L8.5 4.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span data-fr="Vérifiée" data-ar="موثّقة">Vérifiée</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- FORM -->
+  <div class="cf-wrap reveal">
+    <div class="cf-title" data-fr="Partagez votre expérience" data-ar="شاركي تجربتك">Partagez votre expérience</div>
+    <div class="cf-row">
+      <div class="cf-field">
+        <label data-fr="Votre prénom" data-ar="اسمك">Votre prénom</label>
+        <input type="text" placeholder="Fatima"/>
+      </div>
+      <div class="cf-field">
+        <label data-fr="Service utilisé" data-ar="الخدمة المستخدمة">Service utilisé</label>
+        <input type="text" placeholder="Pack Premium, Polygel..."/>
+      </div>
+    </div>
+    <div class="cf-field">
+      <label data-fr="Note" data-ar="التقييم">Note</label>
+      <div class="star-pk" id="starPk">
+        <span onclick="setS(1)">★</span><span onclick="setS(2)">★</span>
+        <span onclick="setS(3)">★</span><span onclick="setS(4)">★</span><span onclick="setS(5)">★</span>
+      </div>
+    </div>
+    <div class="cf-field">
+      <label data-fr="Votre avis" data-ar="رأيك">Votre avis</label>
+      <textarea placeholder="Partagez votre moment Aura Beauty..."></textarea>
+    </div>
+    <button class="cf-sub" data-fr="Publier mon avis" data-ar="نشر رأيي">Publier mon avis</button>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="ct-in">
+    <span class="sec-ey" data-fr="Nous trouver" data-ar="أين نجدنا">Nous trouver</span>
+    <h2 class="sec-t" data-fr="Réservez votre <em>moment de beauté</em>" data-ar="احجزي <em>لحظتك الجمالية</em>">Réservez votre <em>moment de beauté</em></h2>
+    <div class="ct-info">
+      <div class="ct-it">
+        <span class="ct-l" data-fr="Adresse" data-ar="العنوان">Adresse</span>
+        <span class="ct-v" data-fr="Roches Noires, Casablanca" data-ar="الصخور السوداء، الدار البيضاء">Roches Noires, Casablanca</span>
+      </div>
+      <div class="ct-it">
+        <span class="ct-l" data-fr="WhatsApp" data-ar="واتساب">WhatsApp</span>
+        <span class="ct-v"><a href="tel:+212600000000">+212 6 00 00 00 00</a></span>
+      </div>
+      <div class="ct-it">
+        <span class="ct-l">Instagram</span>
+        <span class="ct-v"><a href="https://instagram.com/aurabeauty" target="_blank">@aurabeauty</a></span>
+      </div>
+      <div class="ct-it">
+        <span class="ct-l" data-fr="Horaires" data-ar="أوقات العمل">Horaires</span>
+        <span class="ct-v" data-fr="Lun–Sam · 9h – 20h" data-ar="الإثنين–السبت · ٩ص – ٨م">Lun–Sam · 9h – 20h</span>
+      </div>
+    </div>
+    <a class="btn-dk" href="https://wa.me/212600000000?text=Bonjour%20Aura%20Beauty" target="_blank" data-fr="Réserver sur WhatsApp" data-ar="احجزي عبر واتساب">Réserver sur WhatsApp</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-in">
+    <div class="ft-logo">Aura Beauty</div>
+    <div class="ft-links">
+      <a href="#services" data-fr="Soins" data-ar="خدمات">Soins</a>
+      <a href="#packs" data-fr="Packs" data-ar="باقات">Packs</a>
+      <a href="#gallery" data-fr="Galerie" data-ar="معرض">Galerie</a>
+      <a href="#temoignages" data-fr="Avis" data-ar="آراء">Avis</a>
+      <a href="#contact" data-fr="Contact" data-ar="اتصل">Contact</a>
+    </div>
+    <div class="ft-copy">© 2025 Aura Beauty · Casablanca</div>
+  </div>
+</footer>
+
+<script>
+const nav=document.getElementById('navbar');
+window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>60));
+function openMob(){document.getElementById('mobMenu').classList.add('open')}
+function closeMob(){document.getElementById('mobMenu').classList.remove('open')}
+function setS(n){document.querySelectorAll('#starPk span').forEach((s,i)=>s.classList.toggle('lit',i<n))}
+
+// reveal
+const obs=new IntersectionObserver((es)=>es.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('visible'),i*85);obs.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+
+// THEME — starts dark
+let dark=true;
+function toggleTheme(){
+  dark=!dark;
+  document.documentElement.dataset.theme=dark?'dark':'light';
+  document.getElementById('themeBtn').textContent=dark?'☀ Clair':'🌙 Sombre';
+}
+
+// LANGUAGE
+let isAr=false;
+function toggleLang(){
+  isAr=!isAr;
+  const lang=isAr?'ar':'fr';
+  document.documentElement.lang=isAr?'ar':'fr';
+  document.documentElement.dir=isAr?'rtl':'ltr';
+  document.getElementById('langBtn').textContent=isAr?'FR':'ع AR';
+  // translate all elements with data-fr / data-ar
+  document.querySelectorAll('[data-fr]').forEach(el=>{
+    const val=el.getAttribute('data-'+lang);
+    if(val){
+      if(el.tagName==='INPUT'||el.tagName==='TEXTAREA'){el.placeholder=val}
+      else{el.innerHTML=val}
+    }
+  });
+  // update mobile menu links text
+  const mobLinks=document.querySelectorAll('.mob-menu a');
+  const mobFr=['Soins','Packs','Galerie','Avis','Contact'];
+  const mobAr=['خدمات','باقات','معرض','آراء','اتصل'];
+  mobLinks.forEach((a,i)=>{a.textContent=isAr?mobAr[i]:mobFr[i]});
+}
+</script>
+</body>
+</html>
